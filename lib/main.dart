@@ -6,10 +6,8 @@ void main() {
       debugShowCheckedModeBanner: false,
       home: Scaffold(
         body: Center(
-          child: Text(
-            'Привет! Меня зовут Данил.\nЯ студент группы ИСП-232.',
-            textAlign: TextAlign.center,
-            style: TextStyle(fontSize: 24),
+          child: Image.network(
+            'https://flutter.github.io/assets-for-api-docs/assets/widgets/owl-2.jpg',
           ),
         ),
       ),
